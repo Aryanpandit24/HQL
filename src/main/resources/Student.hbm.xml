@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<hibernate-mapping>
+ 
+ <class name="com.klu.S1LEHQL.Student" table = "student">
+  <id name="sid"/>
+  <property name="sname"/>
+ </class>
+ 
+ </hibernate-mapping>
